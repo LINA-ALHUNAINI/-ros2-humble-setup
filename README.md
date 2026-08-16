@@ -85,14 +85,12 @@ The listener received messages matching the talker’s sequence numbers in real 
 
 ## Screenshots
 
-All screenshots are in the [`screenshots/`](./screenshots) folder:
-
 |#|File            |Description                                                                                                                  |
 |-|----------------|-----------------------------------------------------------------------------------------------------------------------------|
-|1|`vm.png`        |VirtualBox VM configuration (`Ubuntu 22.04 ROS2`)                                                                            |
-|2|`os-check.png`  |`lsb_release -a` output — Ubuntu 22.04.5 LTS / jammy                                                                         |
-|3|`ros-humble.png`|Completed `ros-humble-desktop` installation, `echo $ROS_DISTRO` output (humble), and `ros2 run demo_nodes_cpp talker` running|
-|4|`listener.png`  |`ros2 run demo_nodes_py listener` receiving messages                                                                         |
+|1|`vm.jpg`        |VirtualBox VM configuration (`Ubuntu 22.04 ROS2`)                                                                            |
+|2|`os-check.jpg`  |`lsb_release -a` output — Ubuntu 22.04.5 LTS / jammy                                                                         |
+|3|`ros-humble.jpg`|Completed `ros-humble-desktop` installation, `echo $ROS_DISTRO` output (humble), and `ros2 run demo_nodes_cpp talker` running|
+|4|`listener.jpg`  |`ros2 run demo_nodes_py listener` receiving messages                                                                         |
 
 ## Conclusion
 
@@ -187,14 +185,13 @@ ros2 run demo_nodes_py listener
 
 ## لقطات الشاشة
 
-كل الصور موجودة بمجلد [`screenshots/`](./screenshots):
 
 |#|الملف           |الوصف                                                                                                        |
 |-|----------------|-------------------------------------------------------------------------------------------------------------|
-|1|`vm.png`        |إعدادات الجهاز الافتراضي بـ VirtualBox (`Ubuntu 22.04 ROS2`)                                                 |
-|2|`os-check.png`  |نتيجة `lsb_release -a` — Ubuntu 22.04.5 LTS / jammy                                                          |
-|3|`ros-humble.png`|اكتمال تثبيت `ros-humble-desktop`، نتيجة `echo $ROS_DISTRO` (humble)، وتشغيل `ros2 run demo_nodes_cpp talker`|
-|4|`listener.png`  |تشغيل `ros2 run demo_nodes_py listener` واستقبال الرسائل                                                     |
+|1|`vm.jpg`        |إعدادات الجهاز الافتراضي بـ VirtualBox (`Ubuntu 22.04 ROS2`)                                                 |
+|2|`os-check.jpg`  |نتيجة `lsb_release -a` — Ubuntu 22.04.5 LTS / jammy                                                          |
+|3|`ros-humble.jpg`|اكتمال تثبيت `ros-humble-desktop`، نتيجة `echo $ROS_DISTRO` (humble)، وتشغيل `ros2 run demo_nodes_cpp talker`|
+|4|`listener.jpg`  |تشغيل `ros2 run demo_nodes_py listener` واستقبال الرسائل                                                     |
 
 ## الخلاصة
 
